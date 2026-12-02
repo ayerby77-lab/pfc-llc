@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+._*
+
+# 立创EDA / 编辑器临时文件
+*.bak
+*.tmp
+*.lock
+*.lck
+~$*
+*~
+
+# 导出产物
+*.zip
+*.pdf
+*.gerber
+Gerber/
